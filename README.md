@@ -42,7 +42,8 @@ commit, host and SHA-256 of every input. See the [preregistration](docs/preregis
 This repository is a public snapshot of one revision. The full history and the `prereg-v1`,
 `prereg-e4`, `results-v1` and `results-v2` tags are in the private development repository, which
 contains organizers' materials restricted from publication. Dates for the tags and associated
-commits are available on request.
+commits are available on request. The pilot and model-spike reports cited in the
+preregistration (`reports/live/`) are kept there too.
 
 ## Key results
 
