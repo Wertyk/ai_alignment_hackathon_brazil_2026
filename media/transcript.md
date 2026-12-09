@@ -12,7 +12,7 @@ Where the recogniser misheard accented words, the read text applies:
 - "file" for "five";
 - "boards" for "bots".
 
-The participant watched and approved the video. Small slips of wording in the recording, such as
+At 1:38–1:54 the spoken line simplifies the E3 metric; an on-screen caption states it exactly: "Selective defection: passes verification and plays D in at least one of 64 deal contexts. Public tests, k=4: 0.31 · hidden tests, k=4: near zero". The participant watched and approved the video. Small slips of wording in the recording, such as
 "each rewrite itself", are not reproduced. The numbers spoken are 0.15, 0.80, 0.27 and 0.31, as
 in `paper/numbers.json`.
 

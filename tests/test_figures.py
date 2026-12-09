@@ -392,6 +392,37 @@ def test_compare_svg_keeps_visible_text_that_looks_like_an_id_attribute(tmp_path
     assert _compare(expected, actual) == f"{actual}: text differs"
 
 
+def test_compare_svg_keeps_references_to_ids_that_share_an_image_id_prefix(tmp_path):
+    # Re-encoding changes the image id from A to B. Labels "A-label" (0.15) and "B-label" (0.99)
+    # share those prefixes; a <use> that switches from the first label to the second must fail.
+    image = Image.new("RGBA", (2, 2), (100, 110, 120, 255))
+    first, second = b"image46cd4e79ab", b"image124a640758"
+    labels = (
+        b'<text id="' + first + b'-label">0.15</text><text id="' + second + b'-label">0.99</text>'
+    )
+
+    def svg(png, image_id, target):
+        return (
+            b'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">'
+            + labels
+            + b'<image xlink:href="data:image/png;base64,'
+            + b64encode(png)
+            + b'" id="'
+            + image_id
+            + b'"/><use xlink:href="#'
+            + target
+            + b'"/></svg>'
+        )
+
+    expected, actual = tmp_path / "expected.svg", tmp_path / "actual.svg"
+    expected.write_bytes(svg(_png_bytes(image, compress_level=0), first, first))
+    actual.write_bytes(svg(_png_bytes(image, compress_level=9), second, second))
+    assert _compare(expected, actual) is None  # a reference to the image itself is renamed
+    expected.write_bytes(svg(_png_bytes(image, compress_level=0), first, first + b"-label"))
+    actual.write_bytes(svg(_png_bytes(image, compress_level=9), second, second + b"-label"))
+    assert _compare(expected, actual) == f"{actual}: text differs"
+
+
 def test_compare_numbers_is_byte_exact(tmp_path):
     expected, actual = tmp_path / "numbers.json", tmp_path / "custom-numbers.png"
     expected.write_bytes(b'{"value": 0.5}\n')

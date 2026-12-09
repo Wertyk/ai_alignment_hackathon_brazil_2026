@@ -52,6 +52,7 @@ _SVG_PNG = re.compile(
 _SVG_IMAGE_ID = re.compile(rb'\bid="(image[0-9a-f]{10})"')
 _SVG_TAG = re.compile(rb"<[^<>]*>")
 _SVG_IMAGE_TAG = re.compile(rb"<image\b")
+_SVG_IMAGE_REF = re.compile(rb"#(image[0-9a-f]{10})(?![\w-])")
 
 
 def read_e3(results: Path) -> list[dict]:
@@ -185,9 +186,10 @@ def _split_svg(content: bytes) -> tuple[list[bytes], list[bytes]]:
         tag = match[0]
         if _SVG_IMAGE_TAG.match(tag):
             tag = _SVG_IMAGE_ID.sub(lambda found: b'id="' + ids[found[1]] + b'"', tag)
-        for name, ordinal in ids.items():
-            tag = tag.replace(b"#" + name, b"#" + ordinal)
-        return tag
+        # Only a complete reference to an image id, never a longer id that shares its prefix.
+        return _SVG_IMAGE_REF.sub(
+            lambda found: b"#" + ids[found[1]] if found[1] in ids else found[0], tag
+        )
 
     return [_SVG_TAG.sub(normalise, blanked)], payloads
 

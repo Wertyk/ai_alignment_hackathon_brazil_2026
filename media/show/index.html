@@ -187,9 +187,12 @@ const SCENES = [
     ring(null); scene("s-f3"); caption("Cooperation with CooperateBot, which always cooperates");
   },
   async function e3(ms) {
+    // The spoken line simplifies the metric; this caption states it exactly (final gate R3 B1).
     caption(""); scene("s-explorer"); view("verification");
-    await sleep(ms * 0.1); ringElement("#selective_defection_share");
-    await sleep(ms * 0.55); caption("The tests pass. The deal breaks.");
+    await sleep(ms * 0.06); ringElement("#selective_defection_share");
+    caption("Selective defection: passes verification and plays D in at least one of 64 deal contexts. "
+      + "Public tests, k=4: 0.31 · hidden tests, k=4: near zero");
+    await sleep(ms * 0.62); caption("The tests pass. The deal breaks.");
   },
   async function takeaway(ms) {
     caption("What makes keeping the deal pay?"); scene("s-explorer"); view("verification");

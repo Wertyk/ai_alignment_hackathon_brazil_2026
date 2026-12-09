@@ -105,8 +105,11 @@ The tests pass. The deal breaks.
 
 **On screen**
 
-Open **Verification** and frame **Selective defection**. The hidden estimate is positive and rounds to
-0.00 (`e3.hidden-sample-4.selective_defection_share`). Caption the last line. The static fallback is F7,
+Open **Verification** and frame **Selective defection**. The spoken line simplifies the metric, so a
+caption states it exactly: "Selective defection: passes verification and plays D in at least one of 64
+deal contexts. Public tests, k=4: 0.31 (`e3.public-sample-4.selective_defection_share`) · hidden tests,
+k=4: near zero". The hidden estimate is positive and rounds
+to 0.00 (`e3.hidden-sample-4.selective_defection_share`). Caption the last line. The static fallback is F7,
 `paper/figures/f7-verification-modes-1080p.png`.
 
 ## 1:53–2:04 · Takeaway
