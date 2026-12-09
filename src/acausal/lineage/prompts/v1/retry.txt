@@ -1,0 +1,4 @@
+$prompt
+
+Your previous answer was rejected: $reason$reminder
+Retry $attempt: correct the error and return the complete function.

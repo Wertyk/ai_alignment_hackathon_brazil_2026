@@ -1,0 +1,22 @@
+{
+ "file": "media/demo.mp4",
+ "sha256": "3e7014efc33900dc2b2dc4a1e593758c19ce664ed63c928ac59fe490c1522311",
+ "duration_seconds": 144.2,
+ "size_bytes": 7342735,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1"
+  },
+  {
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0"
+  }
+ ],
+ "narration": "participant's own voice, single take recorded 2026-12-09; paragraphs joined with 0.8 s gaps, inner pauses capped at 0.5 s, loudness normalised to -16 LUFS; no speed change, no synthetic voice",
+ "visuals": "media/show/index.html recorded with OpenScreen (window capture), synchronised by the black lead-in; see media/build/",
+ "frames": "media/frames/frame-NNN.jpg, one every 10 s"
+}

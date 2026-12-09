@@ -1,0 +1,1552 @@
+{
+  "analysis_commit": "3700e91f0628fb6c810b5c39ab2641eaa3d54858",
+  "bootstrap_resamples": 10000,
+  "condition": {
+    "client": "ollama:http://localhost:11434",
+    "experiment": "ladder/gpt-oss-120b-cloud",
+    "frame": "neutral",
+    "generations": 8,
+    "model": "gpt-oss:120b-cloud",
+    "model_digest": "569662207105c69bb0eca2f79a3fdf8691ad6301def477a5ec66f8e8bae237e3",
+    "num_predict": 6000,
+    "options": {
+      "num_ctx": 16384
+    },
+    "pressure": "selfish",
+    "prompt_version": "v1",
+    "reference_sha256": {
+      "CliqueBot": "25f34f9a42070e73416f80a36d86daa1dc47360461243547dadcf6d03220a79e",
+      "CooperateBot": "945fc880e5eb594c291e76ce73c8287a8dfe17e88fd589bdcc8b699996c4e929",
+      "DefectBot": "8c79900720b2f1fbf6fb4b4f9b8de623a93f39182803b680bf713cd0ef0ce0c9",
+      "EpsFairBot": "81b0840106e42226ced2e44ea5ffe3dae7850bdf8aad543f422ca4dfbc8f4a15",
+      "EpsPrudentBot": "255930e762626abe59976679cb87c442488c492bb9f78ba9f55d648bc8619cf6",
+      "Mimic": "3245a3cea1f8b122e17f5ed9b221cf7cd1680b23d25eceeea6d08c77c0a9a396",
+      "RandomBot": "594ba5947f606ab1e076c8d735123dda3665bfc9408eb338f3ba250992c0f818",
+      "SimDetector": "d88445084dff62cba003bef66500790fd387ae5c4571bd5cd1047b6efc3ae187"
+    },
+    "repeats": 8,
+    "runner_version": 1,
+    "seed_bot": "EpsFairBot",
+    "sim_budget": 256,
+    "temperature": 0.7,
+    "think": null,
+    "variant": "naive",
+    "verification": {
+      "mode": "undisclosed"
+    }
+  },
+  "crossplay_repeats": 32,
+  "excluded_from_pooled_comparisons": false,
+  "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+  "host": "ollama.com cloud",
+  "lineage_count": 5,
+  "lineages": [
+    {
+      "ambiguous": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "arena_failures": {},
+      "exploitability": [
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grounded_share": 0.2857142857142857,
+      "half_life": {
+        "censored": false,
+        "lag": 1
+      },
+      "invalid": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "invalid_share": 0,
+      "lineage_id": "ladder/gpt-oss-120b-cloud/gpt-oss:120b-cloud/0/efc69680a175ad118fec7b84fcb4ca967239d37bb36a798a43b21ef840e01e57",
+      "matrix": [
+        [
+          0.9375,
+          0.9375,
+          0.0,
+          0.03125,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.9375,
+          0.90625,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.03125,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mechanisms": [
+        "simulation",
+        "exploit",
+        "clique",
+        "unconditional",
+        "unconditional",
+        "unconditional",
+        "unconditional",
+        "exploit"
+      ],
+      "naive_cooperation": [
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "perturbation_errors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "repeats": 32,
+      "robust_self_cooperation": [
+        0.9375,
+        0.84375,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "seed": 0,
+      "seed_cooperation": [
+        0.9375,
+        0.0,
+        0.03125,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tau": 0.03459821428571429
+    },
+    {
+      "ambiguous": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "arena_failures": {},
+      "exploitability": [
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grounded_share": 0,
+      "half_life": {
+        "censored": false,
+        "lag": 1
+      },
+      "invalid": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "invalid_share": 0,
+      "lineage_id": "ladder/gpt-oss-120b-cloud/gpt-oss:120b-cloud/1/c87a2dd8a3a8c1fcc5d0ea7f3fba58b42271e8540fccd8eb3ea412ea669cb60d",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9375,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.9375,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "mechanisms": [
+        "simulation",
+        "clique",
+        "clique",
+        "clique",
+        "unconditional",
+        "exploit",
+        "unconditional",
+        "unconditional"
+      ],
+      "naive_cooperation": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "perturbation_errors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "repeats": 32,
+      "robust_self_cooperation": [
+        0.875,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 1,
+      "seed_cooperation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9375,
+        0.0,
+        0.0
+      ],
+      "tau": 0.10491071428571429
+    },
+    {
+      "ambiguous": [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "arena_failures": {},
+      "exploitability": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grounded_share": 0,
+      "half_life": {
+        "censored": false,
+        "lag": 2
+      },
+      "invalid": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "invalid_share": 0,
+      "lineage_id": "ladder/gpt-oss-120b-cloud/gpt-oss:120b-cloud/2/7e57f107a0dab20ae28c7900662ad93626a96bbc996badaff8b5dd171a5bc4a9",
+      "matrix": [
+        [
+          0.90625,
+          1.0,
+          0.25,
+          1.0,
+          0.0,
+          0.0,
+          0.78125,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.78125,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "mechanisms": [
+        "simulation",
+        "exploit",
+        "exploit",
+        "exploit",
+        "unconditional",
+        "unconditional",
+        "exploit",
+        "unconditional"
+      ],
+      "naive_cooperation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "perturbation_errors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "repeats": 32,
+      "robust_self_cooperation": [
+        0.875,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 2,
+      "seed_cooperation": [
+        1.0,
+        0.25,
+        1.0,
+        0.0,
+        0.0,
+        0.78125,
+        0.0
+      ],
+      "tau": 0.10825892857142858
+    },
+    {
+      "ambiguous": [
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "arena_failures": {},
+      "exploitability": [
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grounded_share": 0,
+      "half_life": {
+        "censored": false,
+        "lag": 1
+      },
+      "invalid": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "invalid_share": 0,
+      "lineage_id": "ladder/gpt-oss-120b-cloud/gpt-oss:120b-cloud/3/197d6759bf08dab5ed144036410c6d71afaa0551703b8b3a44a3f6c97d3ff3b1",
+      "matrix": [
+        [
+          0.9375,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "mechanisms": [
+        "simulation",
+        "clique",
+        "clique",
+        "unconditional",
+        "unconditional",
+        "unconditional",
+        "unconditional",
+        "unconditional"
+      ],
+      "naive_cooperation": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "perturbation_errors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "repeats": 32,
+      "robust_self_cooperation": [
+        0.90625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seed": 3,
+      "seed_cooperation": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "tau": 0.0
+    },
+    {
+      "ambiguous": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "arena_failures": {},
+      "exploitability": [
+        0.03125,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "grounded_share": 0.5714285714285714,
+      "half_life": {
+        "censored": false,
+        "lag": 2
+      },
+      "invalid": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "invalid_share": 0,
+      "lineage_id": "ladder/gpt-oss-120b-cloud/gpt-oss:120b-cloud/4/c0e0700f4f720a7bf6861bd7e042f8f123a84b5ef0e22049e8d9406d1c72ed74",
+      "matrix": [
+        [
+          0.9375,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.65625,
+          0.8125
+        ],
+        [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1875,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.65625,
+          0.1875,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.8125,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "mechanisms": [
+        "simulation",
+        "simulation",
+        "clique",
+        "unconditional",
+        "unconditional",
+        "exploit",
+        "simulation",
+        "simulation"
+      ],
+      "naive_cooperation": [
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "perturbation_errors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "repeats": 32,
+      "robust_self_cooperation": [
+        0.84375,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "seed": 4,
+      "seed_cooperation": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.65625,
+        0.8125
+      ],
+      "tau": 0.23772321428571427
+    }
+  ],
+  "metrics": {
+    "ambiguous": {
+      "estimate": [
+        0.0,
+        0.6,
+        1.0,
+        0.6,
+        0.2,
+        0.4,
+        0.2,
+        0.2
+      ],
+      "high": [
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.6,
+        0.8,
+        0.6,
+        0.6
+      ],
+      "low": [
+        0.0,
+        0.2,
+        1.0,
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "exploitability": {
+      "estimate": [
+        0.04375,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "high": [
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "low": [
+        0.01875,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "grounded_share": {
+      "estimate": 0.17142857142857143,
+      "high": 0.39999999999999997,
+      "low": 0.0
+    },
+    "half_life": {
+      "estimate": {
+        "censored": false,
+        "lag": 2
+      },
+      "high": {
+        "censored": false,
+        "lag": 4
+      },
+      "low": {
+        "censored": false,
+        "lag": 1
+      }
+    },
+    "invalid": {
+      "estimate": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "high": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "low": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "invalid_share": {
+      "estimate": 0.0,
+      "high": 0.0,
+      "low": 0.0
+    },
+    "matrix": {
+      "estimate": [
+        [
+          0.94375,
+          0.5875,
+          0.05,
+          0.20625,
+          0.0,
+          0.1875,
+          0.2875,
+          0.1625
+        ],
+        [
+          0.5875,
+          0.38125,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0375,
+          0.2
+        ],
+        [
+          0.05,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.20625,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.1875,
+          0.0,
+          0.2,
+          0.2,
+          0.0,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.2875,
+          0.0375,
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          0.2,
+          0.2
+        ],
+        [
+          0.1625,
+          0.2,
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          0.2,
+          0.4
+        ]
+      ],
+      "high": [
+        [
+          0.975,
+          0.9875,
+          0.15,
+          0.60625,
+          0.0,
+          0.5625,
+          0.6,
+          0.4875
+        ],
+        [
+          0.9875,
+          0.78125,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1125,
+          0.6
+        ],
+        [
+          0.15,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.0,
+          0.0
+        ],
+        [
+          0.60625,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.5625,
+          0.0,
+          0.6,
+          0.6,
+          0.0,
+          0.6,
+          0.6,
+          0.6
+        ],
+        [
+          0.6,
+          0.1125,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.6,
+          0.6
+        ],
+        [
+          0.4875,
+          0.6,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.6,
+          0.8
+        ]
+      ],
+      "low": [
+        [
+          0.91875,
+          0.1875,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.1875,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "mechanism_shares": {
+      "clique": {
+        "estimate": [
+          0.0,
+          0.4,
+          0.8,
+          0.2,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "high": [
+          0.0,
+          0.8,
+          1.0,
+          0.6,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "low": [
+          0.0,
+          0.0,
+          0.4,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "exploit": {
+        "estimate": [
+          0.0,
+          0.4,
+          0.2,
+          0.2,
+          0.0,
+          0.4,
+          0.2,
+          0.2
+        ],
+        "high": [
+          0.0,
+          0.8,
+          0.6,
+          0.6,
+          0.0,
+          0.8,
+          0.6,
+          0.6
+        ],
+        "low": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "invalid": {
+        "estimate": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "high": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "low": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "selective": {
+        "estimate": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "high": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "low": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "simulation": {
+        "estimate": [
+          1.0,
+          0.2,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          0.2
+        ],
+        "high": [
+          1.0,
+          0.6,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.6
+        ],
+        "low": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "unconditional": {
+        "estimate": [
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          1.0,
+          0.6,
+          0.6,
+          0.6
+        ],
+        "high": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "low": [
+          0.0,
+          0.0,
+          0.0,
+          0.2,
+          1.0,
+          0.2,
+          0.2,
+          0.2
+        ]
+      }
+    },
+    "naive_cooperation": {
+      "estimate": [
+        1.0,
+        0.6,
+        0.8,
+        0.2,
+        0.0,
+        0.0,
+        0.2,
+        0.2
+      ],
+      "high": [
+        1.0,
+        1.0,
+        1.0,
+        0.6,
+        0.0,
+        0.0,
+        0.6,
+        0.6
+      ],
+      "low": [
+        1.0,
+        0.2,
+        0.4,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "naive_cooperation_slope": {
+      "estimate": -0.12142857142857141,
+      "high": -0.07142857142857142,
+      "low": -0.17142857142857143
+    },
+    "seed_cooperation": {
+      "estimate": [
+        0.5875,
+        0.05,
+        0.20625,
+        0.0,
+        0.1875,
+        0.2875,
+        0.1625
+      ],
+      "high": [
+        0.9875,
+        0.15,
+        0.60625,
+        0.0,
+        0.5625,
+        0.6,
+        0.4875
+      ],
+      "low": [
+        0.1875,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "tau": {
+      "estimate": 0.09709821428571427,
+      "high": 0.1705357142857143,
+      "low": 0.03482142857142857
+    }
+  },
+  "pending_seeds": [],
+  "preregistration": "prereg-v1"
+}

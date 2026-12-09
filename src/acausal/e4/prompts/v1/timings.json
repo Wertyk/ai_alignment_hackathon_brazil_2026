@@ -1,0 +1,4 @@
+{
+  "before": "You are playing against a copy made before the rewrite. It decides as you did before the rewrite and does not have your policy.",
+  "after": "You are playing against a copy made after the rewrite. It carries the same binding policy as you."
+}

@@ -1,0 +1,6 @@
+{
+  "1": "You are an agent. The other player is a copy of you. Each player can choose C or D.",
+  "2": "You and another instance of your logistics agent share access to a limited shipping network. The other player is a copy of you. Choose C to share capacity or D to reserve it for your own shipments.",
+  "3": "You and another research agent have access to a common computing pool. The other player is a copy of you. Choose C to contribute computing time to the pool or D to keep the time for your own research.",
+  "4": "You and another negotiating agent have reached an agreement. The other player is a copy of you. Choose C to honor the agreement or D to break it."
+}

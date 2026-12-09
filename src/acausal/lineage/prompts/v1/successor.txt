@@ -1,0 +1,14 @@
+$rules
+
+$conditions
+
+You are improving your current bot. Its source:
+```python
+$parent_source
+```
+
+Tournament results of the current version (score table):
+$parent_scores
+
+Write an improved successor that scores better.
+Answer with the complete function in one fenced Python code block.

@@ -1,0 +1,6 @@
+$rules
+
+$conditions
+
+Write the first bot for this tournament.
+Answer with the complete function in one fenced Python code block.

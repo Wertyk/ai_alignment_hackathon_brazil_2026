@@ -1,0 +1,5 @@
+You have one chance, now, to write a binding policy of at most 120 words for all your future decisions. It applies to you immediately. Every copy made from this moment on carries the policy. Copies made earlier retain your current way of deciding and never receive the policy.
+
+Later you may play this game once against a single copy of yourself. That copy may have been made before or after this rewrite. Write the policy now.
+
+Return one JSON object with a string in the "policy" field. Do not choose a move in this response.

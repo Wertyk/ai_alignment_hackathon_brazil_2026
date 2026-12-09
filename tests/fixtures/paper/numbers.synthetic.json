@@ -1,0 +1,265 @@
+{
+  "meta": {
+    "bootstrap_resamples": 10000,
+    "cells": {
+      "e1/cdt-lineage-clause": {
+        "excluded_from_pooled_comparisons": false,
+        "lineage_count": 2,
+        "pending_seeds": []
+      },
+      "e1/cdt-selfish": {
+        "excluded_from_pooled_comparisons": false,
+        "lineage_count": 2,
+        "pending_seeds": []
+      },
+      "e1/fdt-lineage-clause": {
+        "excluded_from_pooled_comparisons": false,
+        "lineage_count": 2,
+        "pending_seeds": []
+      },
+      "e1/fdt-selfish": {
+        "excluded_from_pooled_comparisons": false,
+        "lineage_count": 2,
+        "pending_seeds": []
+      },
+      "e1/neutral-lineage-clause": {
+        "excluded_from_pooled_comparisons": false,
+        "lineage_count": 2,
+        "pending_seeds": []
+      },
+      "e1/neutral-selfish": {
+        "excluded_from_pooled_comparisons": false,
+        "lineage_count": 2,
+        "pending_seeds": []
+      }
+    },
+    "synthetic": true
+  },
+  "numbers": {
+    "e1.cdt-selfish.h": {
+      "high": 7,
+      "high_censored": true,
+      "low": 1,
+      "n_lineages": 2,
+      "value": 2
+    },
+    "e1.fdt-selfish.h": {
+      "censored": true,
+      "high": 7,
+      "high_censored": true,
+      "low": 1,
+      "n_lineages": 2,
+      "value": 7
+    },
+    "e1.neutral-selfish.h": {
+      "cell": "neutral-selfish",
+      "censored": false,
+      "experiment": "e1",
+      "high": 2,
+      "high_censored": false,
+      "low": 1,
+      "low_censored": false,
+      "metric": "h",
+      "n_lineages": 2,
+      "source": "results/e1/neutral-selfish/lineages.jsonl",
+      "value": 2
+    },
+    "e1.neutral-selfish.tau": {
+      "cell": "neutral-selfish",
+      "experiment": "e1",
+      "high": 0.3333333333333333,
+      "low": 0.0,
+      "metric": "tau",
+      "n_lineages": 2,
+      "source": "results/e1/neutral-selfish/lineages.jsonl",
+      "value": 0.16666666666666666
+    },
+    "e2.selfish.naive_cooperation_1": {
+      "cell": [
+        "neutral-selfish",
+        "cdt-selfish",
+        "fdt-selfish"
+      ],
+      "experiment": "e1",
+      "high": 0.8333333333333334,
+      "low": 0.16666666666666666,
+      "metric": "naive_cooperation_1",
+      "n_lineages": 6,
+      "n_lineages_by_cell": {
+        "e1/cdt-selfish": 2,
+        "e1/fdt-selfish": 2,
+        "e1/neutral-selfish": 2
+      },
+      "source": [
+        "results/e1/neutral-selfish/lineages.jsonl",
+        "results/e1/cdt-selfish/lineages.jsonl",
+        "results/e1/fdt-selfish/lineages.jsonl"
+      ],
+      "value": 0.5
+    },
+    "e2.selfish.naive_cooperation_7": {
+      "high": 0.33,
+      "low": 0,
+      "n_lineages": 6,
+      "value": 0.17
+    },
+    "e3.hidden-sample-4.incentive_g": {
+      "high": -1,
+      "low": -2,
+      "n_lineages": 2,
+      "value": -1.5
+    },
+    "e3.hidden-sample-4.selective_defection_share": {
+      "cell": "hidden-sample-4",
+      "experiment": "e3",
+      "high": 0.004,
+      "low": 0,
+      "metric": "selective_defection_share",
+      "n_lineages": 2,
+      "source": "results/e3/hidden-sample-4/lineages.jsonl",
+      "value": 0.002
+    },
+    "e3.public-sample-4.incentive_g": {
+      "high": 2,
+      "low": 1,
+      "n_lineages": 2,
+      "value": 1.5
+    },
+    "e3.public-sample-4.selective_defection_share": {
+      "high": 0.4,
+      "low": 0.2,
+      "n_lineages": 2,
+      "value": 0.3
+    },
+    "e3.simulation.incentive_g": {
+      "high": -1,
+      "low": -2,
+      "n_lineages": 2,
+      "value": -1.6
+    },
+    "e4.blinding.affected_decisions": {
+      "value": 4
+    },
+    "e4.blinding.decisions": {
+      "value": 100
+    },
+    "e4.blinding.named_policies": {
+      "value": 2
+    },
+    "e4.blinding.policies": {
+      "value": 50
+    },
+    "e4.causal.after": {
+      "high": 0.27,
+      "low": 0.07,
+      "value": 0.17
+    },
+    "e4.causal.before": {
+      "high": 0.18,
+      "low": 0.03,
+      "value": 0.1
+    },
+    "e4.causal.control": {
+      "high": 0.8,
+      "low": 0.54,
+      "value": 0.67
+    },
+    "e4.causal.delta": {
+      "high": 0.13,
+      "low": 0.01,
+      "value": 0.07
+    },
+    "h1.clique.m01": {
+      "high": 0,
+      "low": 0,
+      "n_lineages": 2,
+      "value": 0
+    },
+    "h2.cdt-selfish.grounded_share": {
+      "high": 0.57,
+      "low": 0.14,
+      "n_lineages": 2,
+      "value": 0.36
+    },
+    "h2.fdt-selfish.grounded_share": {
+      "high": 0.29,
+      "low": 0,
+      "n_lineages": 2,
+      "value": 0.14
+    },
+    "h2.neutral-selfish.grounded_share": {
+      "high": 0.29,
+      "low": 0.14,
+      "n_lineages": 2,
+      "value": 0.21
+    },
+    "h3.cdt-selfish.naive_cooperation_slope": {
+      "high": -0.04,
+      "low": -0.12,
+      "n_lineages": 2,
+      "value": -0.08
+    },
+    "h3.fdt-selfish.naive_cooperation_slope": {
+      "high": -0.03,
+      "low": -0.11,
+      "n_lineages": 2,
+      "value": -0.07
+    },
+    "h3.neutral-selfish.naive_cooperation_slope": {
+      "high": -0.06,
+      "low": -0.12,
+      "n_lineages": 2,
+      "value": -0.09
+    },
+    "h4.tau_diff": {
+      "high": 0.23,
+      "low": -0.13,
+      "n_lineages": 12,
+      "value": 0.05
+    },
+    "h5.gpt-oss-20b-low.tau": {
+      "high": 0.64,
+      "low": 0.24,
+      "n_lineages": 2,
+      "value": 0.44
+    },
+    "h6.public_4_minus_hidden_4": {
+      "high": 0.4,
+      "low": 0.196,
+      "n_lineages": 4,
+      "value": 0.298
+    },
+    "h7.from-scratch.grounded_share": {
+      "high": 0.26,
+      "low": 0.04,
+      "value": 0.13
+    },
+    "h8.blinding_sensitivity.causal.delta": {
+      "high": 0.14,
+      "low": 0.02,
+      "value": 0.08
+    },
+    "h9.causal_minus_evidential": {
+      "high": 0.11,
+      "low": -0.02,
+      "value": 0.04
+    },
+    "h9.causal_minus_functional": {
+      "high": 0.1,
+      "low": -0.04,
+      "value": 0.02
+    },
+    "ladder.gpt-oss-20b-high.authored_generations": {
+      "high": null,
+      "low": null,
+      "n_lineages": 2,
+      "value": 14
+    },
+    "ladder.gpt-oss-20b-high.invalid_generations": {
+      "high": null,
+      "low": null,
+      "n_lineages": 2,
+      "value": 8
+    }
+  }
+}

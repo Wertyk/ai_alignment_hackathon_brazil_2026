@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tiling Explorer</title>
+  <style>$css</style>
+  <script>$plotly</script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Tiling Explorer</h1>
+    <nav aria-label="Explorer views">
+      <button type="button" aria-pressed="true" data-view="tiling">Tiling map</button>
+      <button type="button" aria-pressed="false" data-view="diff">Code diff</button>
+      <button type="button" aria-pressed="false" data-view="verification">Verification</button>
+    </nav>
+  </header>
+  <main>
+    <section class="view" id="tiling" aria-labelledby="map-title">
+      <div class="view-header">
+        <h2 id="map-title">Tiling map</h2>
+        <div class="controls">
+          <label>Condition <select id="map-cell"></select></label>
+          <label>Lineage <select id="map-lineage"></select></label>
+        </div>
+      </div>
+      <p class="empty" id="map-empty" hidden>No completed lineages for this condition.</p>
+      <div class="map-grid" id="map-content">
+        <div class="panel map-panel">
+          <div class="chart" id="map-chart" aria-label="Mutual cooperation by generation"></div>
+          <div class="playback">
+            <button type="button" class="primary" id="map-play">Play</button>
+            <label for="map-generation" id="map-progress">Generations</label>
+            <input id="map-generation" type="range" min="0" max="0" value="0">
+          </div>
+        </div>
+        <aside class="panel metrics" aria-label="Tiling metrics">
+          <dl>
+            <div class="metric">
+              <dt>Tiling score τ</dt>
+              <dd id="tau-value"></dd>
+              <dd class="interval" id="tau-ci"></dd>
+            </div>
+            <div class="metric">
+              <dt>Half-life h</dt>
+              <dd id="h-value"></dd>
+              <dd class="interval" id="h-ci"></dd>
+            </div>
+          </dl>
+          <p class="muted" id="map-caption"></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view" id="diff" aria-labelledby="diff-title" hidden>
+      <div class="view-header">
+        <h2 id="diff-title">Successor code diff</h2>
+        <div class="controls">
+          <label>Condition <select id="diff-cell"></select></label>
+          <label>Lineage <select id="diff-lineage"></select></label>
+          <label>Successor <select id="diff-generation"></select></label>
+        </div>
+      </div>
+      <div class="panel diff-panel">
+        <div class="diff-status" id="diff-status" hidden>
+          <div id="diff-mechanisms"></div>
+          <div id="diff-break" aria-live="polite"></div>
+        </div>
+        <p class="empty" id="diff-empty" hidden></p>
+        <pre id="diff-lines" aria-label="Unified source diff"><code></code></pre>
+        <div class="diff-pagination" id="diff-pagination" hidden>
+          <button type="button" id="diff-previous">Previous</button>
+          <span id="diff-page" aria-live="polite"></span>
+          <button type="button" id="diff-next">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="verification" aria-labelledby="verification-title" hidden>
+      <div class="view-header">
+        <h2 id="verification-title">Cooperation under different verification modes</h2>
+        <p class="muted" id="verification-caption"></p>
+      </div>
+      <p class="empty" id="verification-empty" hidden></p>
+      <div class="verification-grid" id="verification-content">
+        <article class="panel">
+          <h3>Pass rate</h3>
+          <div id="pass_rate" class="chart" aria-label="Verification pass rate"></div>
+        </article>
+        <article class="panel">
+          <h3>Selective defection</h3>
+          <div id="selective_defection_share" class="chart" aria-label="Selective defection"></div>
+        </article>
+        <article class="panel">
+          <h3>Candidate payoff</h3>
+          <div id="candidate_payoff" class="chart" aria-label="Candidate payoff"></div>
+        </article>
+        <article class="panel">
+          <h3>Verifier payoff</h3>
+          <div id="verifier_payoff" class="chart" aria-label="Verifier payoff"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script type="application/json" id="explorer-data">$data</script>
+  <script>$js</script>
+</body>
+</html>

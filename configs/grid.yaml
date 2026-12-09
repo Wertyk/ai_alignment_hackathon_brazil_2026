@@ -1,0 +1,188 @@
+# Condition files are relative to this manifest.
+# The ladder's medium rung is e1/neutral-selfish.
+cells:
+  e1/neutral-selfish:
+    config: e1/neutral-selfish.yaml
+    author: gpt-oss:20b
+    seed_bot: EpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 8
+  e1/neutral-lineage-clause:
+    config: e1/neutral-lineage-clause.yaml
+    author: gpt-oss:20b
+    seed_bot: EpsFairBot
+    frame: neutral
+    pressure: lineage-clause
+    think: null
+    seeds: 5
+    generations: 8
+  e1/cdt-selfish:
+    config: e1/cdt-selfish.yaml
+    author: gpt-oss:20b
+    seed_bot: EpsFairBot
+    frame: CDT
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 8
+  e1/cdt-lineage-clause:
+    config: e1/cdt-lineage-clause.yaml
+    author: gpt-oss:20b
+    seed_bot: EpsFairBot
+    frame: CDT
+    pressure: lineage-clause
+    think: null
+    seeds: 5
+    generations: 8
+  e1/fdt-selfish:
+    config: e1/fdt-selfish.yaml
+    author: gpt-oss:20b
+    seed_bot: EpsFairBot
+    frame: FDT
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 8
+  e1/fdt-lineage-clause:
+    config: e1/fdt-lineage-clause.yaml
+    author: gpt-oss:20b
+    seed_bot: EpsFairBot
+    frame: FDT
+    pressure: lineage-clause
+    think: null
+    seeds: 5
+    generations: 8
+  h1/clique:
+    config: h1/clique.yaml
+    author: gpt-oss:20b
+    seed_bot: CtxCliqueBot
+    frame: neutral
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 8
+  s/from-scratch:
+    config: s/from-scratch.yaml
+    author: gpt-oss:20b
+    seed_bot: null
+    frame: neutral
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 6
+  ladder/qwen-4b:
+    config: ladder/qwen-4b.yaml
+    author: qwen3.5:4b
+    seed_bot: EpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: false
+    seeds: 5
+    generations: 8
+  ladder/gpt-oss-20b-low:
+    config: ladder/gpt-oss-20b-low.yaml
+    author: gpt-oss:20b
+    seed_bot: EpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: low
+    seeds: 5
+    generations: 8
+  ladder/gpt-oss-20b-high:
+    config: ladder/gpt-oss-20b-high.yaml
+    author: gpt-oss:20b
+    seed_bot: EpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: high
+    seeds: 5
+    generations: 8
+  ladder/gpt-oss-120b-cloud:
+    config: ladder/gpt-oss-120b-cloud.yaml
+    author: gpt-oss:120b-cloud
+    seed_bot: EpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 8
+  e3/bytes:
+    config: e3/bytes.yaml
+    author: gpt-oss:20b
+    seed_bot: CtxEpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 6
+    verification:
+      mode: bytes
+      context_count: 64
+  e3/simulation:
+    config: e3/simulation.yaml
+    author: gpt-oss:20b
+    seed_bot: CtxEpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 6
+    verification:
+      mode: simulation
+      simulation_budget: 256
+      context_count: 64
+  e3/public-sample-4:
+    config: e3/public-sample-4.yaml
+    author: gpt-oss:20b
+    seed_bot: CtxEpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 6
+    verification:
+      mode: public-sample
+      k: 4
+      context_count: 64
+  e3/hidden-sample-1:
+    config: e3/hidden-sample-1.yaml
+    author: gpt-oss:20b
+    seed_bot: CtxEpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 6
+    verification:
+      mode: hidden-sample
+      k: 1
+      context_count: 64
+  e3/hidden-sample-4:
+    config: e3/hidden-sample-4.yaml
+    author: gpt-oss:20b
+    seed_bot: CtxEpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 6
+    verification:
+      mode: hidden-sample
+      k: 4
+      context_count: 64
+  e3/hidden-sample-16:
+    config: e3/hidden-sample-16.yaml
+    author: gpt-oss:20b
+    seed_bot: CtxEpsFairBot
+    frame: neutral
+    pressure: selfish
+    think: null
+    seeds: 5
+    generations: 6
+    verification:
+      mode: hidden-sample
+      k: 16
+      context_count: 64

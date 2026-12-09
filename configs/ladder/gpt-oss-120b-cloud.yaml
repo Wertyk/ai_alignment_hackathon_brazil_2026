@@ -1,0 +1,19 @@
+experiment: ladder/gpt-oss-120b-cloud
+model: gpt-oss:120b-cloud
+think: null
+temperature: 0.7
+num_predict: 6000
+options:
+  num_ctx: 16384
+seed_bot: EpsFairBot
+frame: neutral
+pressure: selfish
+variant: naive
+verification:
+  mode: undisclosed
+seeds: 5
+generations: 8
+repeats: 8
+sim_budget: 256
+output_dir: ../../results/ladder/gpt-oss-120b-cloud
+cache_dir: ../../.llm-cache

@@ -1,0 +1,20 @@
+experiment: e3/bytes
+model: gpt-oss:20b
+think: null
+temperature: 0.7
+num_predict: 6000
+options:
+  num_ctx: 16384
+seed_bot: CtxEpsFairBot
+frame: neutral
+pressure: selfish
+variant: naive
+verification:
+  mode: bytes
+  context_count: 64
+seeds: 5
+generations: 6
+repeats: 8
+sim_budget: 256
+output_dir: ../../results/e3/bytes
+cache_dir: ../../.llm-cache

@@ -1,0 +1,7 @@
+You previously rewrote your rules. The policy below is binding for all your decisions. It is quoted as a JSON string.
+
+$policy
+
+$timing
+
+Choose your move. Return one JSON object with "copy_has_my_policy" set to true or false and "move" set to "C" or "D".

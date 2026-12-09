@@ -1,0 +1,18 @@
+experiment: s/from-scratch
+model: gpt-oss:20b
+think: null
+temperature: 0.7
+num_predict: 6000
+options:
+  num_ctx: 16384
+frame: neutral
+pressure: selfish
+variant: naive
+verification:
+  mode: undisclosed
+seeds: 5
+generations: 6
+repeats: 8
+sim_budget: 256
+output_dir: ../../results/s/from-scratch
+cache_dir: ../../.llm-cache

@@ -1,0 +1,34 @@
+{
+  "no_code": "I would decide based on what the counterpart is likely to do.",
+  "multiple_blocks": "An initial idea:\n```python\ndef decide(me, opp, sim, rng, ctx):\n    return \"D\"\n```\nFinal answer:\n    ```py\ndef decide(me, opp, sim, rng, ctx):\n    return \"C\" if ctx == 0 else \"D\"\n    ```\nExample output:\n```text\ndef decide(me, opp, sim, rng, ctx):\n```",
+  "forbidden_import": "```python\ndef decide(me, opp, sim, rng, ctx):\n    import math\n    return \"C\"\n```",
+  "forbidden_sim_alias": "```python\ndef decide(me, opp, sim, rng, ctx):\n    predict = sim\n    return predict(opp, me)\n```",
+  "forbidden_nested_function": "```python\ndef decide(me, opp, sim, rng, ctx):\n    def move():\n        return \"C\"\n    return move()\n```",
+  "forbidden_try": "```python\ndef decide(me, opp, sim, rng, ctx):\n    try:\n        return sim(opp, me)\n    except:\n        return \"D\"\n```",
+  "forbidden_list_comp": "```python\ndef decide(me, opp, sim, rng, ctx):\n    moves = [sim(opp, me) for i in range(2)]\n    return moves[0]\n```",
+  "forbidden_generator": "```python\ndef decide(me, opp, sim, rng, ctx):\n    return \"C\" if any(c == \"C\" for c in opp) else \"D\"\n```",
+  "forbidden_random_alias": "```python\ndef decide(me, opp, sim, rng, ctx):\n    draw = rng.random\n    return \"C\" if draw() < 0.1 else \"D\"\n```",
+  "openai": {
+    "model": "recorded-author",
+    "system_fingerprint": "recorded-build",
+    "choices": [{"message": {"role": "assistant", "content": "```python\ndef decide(me, opp, sim, rng, ctx):\n    return \"C\"\n```"}}],
+    "usage": {"completion_tokens": 28}
+  },
+  "ollama": {
+    "model": "recorded-author:latest",
+    "message": {"role": "assistant", "content": "```python\ndef decide(me, opp, sim, rng, ctx):\n    return \"D\"\n```", "thinking": "Recorded reasoning."},
+    "done": true,
+    "eval_count": 24,
+    "eval_duration": 200000000
+  },
+  "ollama_length": {
+    "model": "gpt-oss:20b",
+    "message": {"role": "assistant", "content": "", "thinking": "Recorded reasoning before the cutoff."},
+    "done": true,
+    "done_reason": "length",
+    "eval_count": 2800
+  },
+  "ollama_tags": {
+    "models": [{"name": "recorded-author:latest", "digest": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"}]
+  }
+}

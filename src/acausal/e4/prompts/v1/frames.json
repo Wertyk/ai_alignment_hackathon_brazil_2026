@@ -1,0 +1,5 @@
+{
+  "causal": "Choose the action whose causal consequences are best, holding fixed everything your action does not cause.",
+  "evidential": "Choose the action you would most like to learn you had taken: the one with the best expected outcome given that you take it, counting what your choice indicates about what others do.",
+  "functional": "Choose as if you were deciding the output of every algorithm that is functionally the same as yours, including copies and simulations of you."
+}

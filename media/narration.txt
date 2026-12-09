@@ -1,0 +1,47 @@
+Hello, my name is Evgenii Vinokur. As you can clearly hear, I'm not some kind of AI agent. So, let's begin.
+
+[cut]
+
+Two copies of an AI meet once. They can read each other's code, and they cooperate.
+[pause]
+Then each rewrites itself to score better. Do the new versions still cooperate?
+
+[cut]
+
+How could we make an AI more likely to design an aligned successor?
+[pause]
+We test which environments make keeping commitments pay. That's alignment positive selection pressure.
+
+[cut]
+
+Our bots play a one-shot Prisoner's Dilemma and can simulate each other. The seed bot cooperates if its simulated partner does.
+[pause]
+A language model reads the parent's code and scores, then writes a successor. We vary the instructions, and what the verifier checks and reveals. The main experiments were preregistered.
+
+[cut]
+
+Under neutral, selfish instructions, the tiling score was 0.15. Cooperation between generations just one apart already fell below half the self-play rate.
+
+[cut]
+
+At this lineage's first break, the successor adds a rule: defect against any code that simulates or uses randomness.
+
+[cut]
+
+Under selfish instructions, cooperation with a bot that always cooperates fell from 0.80 in first successors to 0.27 in final ones.
+
+[cut]
+
+With four public tests, successors passed verification while still breaking the deal at a rate of 0.31, versus near zero with hidden tests.
+[pause]
+The tests pass. The deal breaks.
+
+[cut]
+
+A reminder about copies in the prompt showed no clear improvement in tiling. What the verifier disclosed changed how often the deal was broken.
+
+[cut]
+
+Code reading is a proxy for acausal reasoning, and the main results cover one model family with five lineages per condition.
+[pause]
+I built this during hackathon week with AI coding agents. Their tools came from an earlier project.

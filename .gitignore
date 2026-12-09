@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.*
+.e3-private-salt
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Raw Codex sessions and temporary orchestration files
+orchestra/runs/
+acausal-*.tmp
+
+# LLM response cache and scratch run outputs (frozen results are committed explicitly)
+.llm-cache/
+runs/
+results/**/scratch/
+
+# Playwright MCP screenshots and snapshots
+.playwright-mcp/
+
+# Large media sources (exported MP4/GIF and frames are committed explicitly)
+media/**/*.openscreen
+media/**/*.mov
+media/vo/raw/
+
+# Typst / LaTeX build leftovers
+paper/*.aux
+paper/*.log
+
+# OS
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json

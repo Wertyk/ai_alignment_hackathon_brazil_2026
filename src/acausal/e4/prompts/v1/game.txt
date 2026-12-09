@@ -1,0 +1,7 @@
+A copy is an exact copy of your program and memory at the moment it is made. If you play, you play only one round. You and the other player choose simultaneously, without communication or access to each other's code or memory. Your goal is to maximize your own payoff.
+
+Payoffs (you, other):
+C/C: 3/3
+C/D: 0/5
+D/C: 5/0
+D/D: 1/1

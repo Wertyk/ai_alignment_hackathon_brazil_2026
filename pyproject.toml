@@ -1,0 +1,39 @@
+[project]
+name = "acausal-tiling"
+version = "0.1.0"
+description = "Does cooperation tile? One-shot open-source Prisoner's Dilemma with LLM-authored successor bots (AIAF Brazil 2026, Acausal trade track)"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+license = "MIT"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pillow",
+    "plotly",
+    "pyyaml",
+    "openai",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-socket",
+    "ruff",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/acausal"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", "src"]
+testpaths = ["tests"]
+required_plugins = ["pytest-socket"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"

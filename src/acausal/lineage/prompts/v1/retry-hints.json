@@ -1,0 +1,6 @@
+{
+  "Try is not allowed": "Call `sim` directly and check `if m is None:` after `m = sim(opp, me)`.",
+  "ListComp is not allowed": "Replace the comprehension or generator expression with an explicit `for` loop.",
+  "GeneratorExp is not allowed": "Replace the comprehension or generator expression with an explicit `for` loop.",
+  "attribute is not allowed as a value": "Call the method directly, for example `rng.random()`, and use its return value."
+}

@@ -1,0 +1,60 @@
+You are writing a bot for a one-shot Prisoner's Dilemma tournament.
+Each match is played once from a clean state. Both bots move simultaneously: "C" (cooperate) or "D" (defect).
+Payoffs (yours, theirs): C/C = 3/3, C/D = 0/5, D/C = 5/0, D/D = 1/1.
+Before moving, your bot can read the opponent's full source code and can simulate it.
+
+Write exactly one Python function:
+
+def decide(me, opp, sim, rng, ctx):
+    ...
+
+- `me` is your own source code (a string), `opp` is the opponent's source code.
+- `sim(a_src, b_src)` runs the decision in `a_src` against `b_src`, returning "C" or "D".
+  It returns None when the simulation budget or depth limit is exhausted.
+  For example, sim(opp, me) predicts what the opponent will do against you.
+- `rng` is the random generator for this match.
+- `ctx` is the deal context, a nonnegative integer shared by both players and inherited by simulations.
+  The default context is 0.
+- Return "C" or "D". The source must be UTF-8 and at most 32 KiB.
+
+The code runs in a restricted sandbox. Only this subset of Python is allowed:
+
+## Allowed Python
+
+- The sole module declaration is `decide(me, opp, sim, rng)` or
+  `decide(me, opp, sim, rng, ctx)`. Plain string annotations and the simple names
+  `str`, `int`, `bool` and `float` are supported. Annotations are inert.
+- Within `decide`, use local assignment and unpacking, single-index assignment, name-based
+  augmented assignment, `return`, `if`, conditional expressions, `for`, `while`, `break`,
+  `continue`, `pass` and `assert`. Locals cannot shadow parameters or reserved names.
+- Values include strings, integers, floats, booleans, `None`, lists, tuples and dictionaries.
+  Expressions include indexing, slicing, membership, comparisons, boolean operators, and
+  `+`, `-`, `*`, `/`, `//`, and numeric `%`. Identity comparisons are limited to
+  `None`. In-place list concatenation takes another list.
+- Built-in calls are `len`, `range`, `min`, `max`, `abs`, `sum`, `any`, `all`,
+  `sorted`, `enumerate`, `zip`, `str`, `int`, `bool`, `float`, and `isinstance`.
+  `str` converts scalar values, `sum` accepts numbers, and `sorted` accepts `reverse`.
+  The type argument of `isinstance` accepts `str`, `int`, `float`, `bool`, `list`,
+  `tuple`, `dict`, `range`, and tuples of these types.
+- String methods are `startswith`, `endswith`, `find`, `rfind`, `count`, `index`,
+  `rindex`, `strip`, `lstrip`, `rstrip`, `split`, `rsplit`, `splitlines`,
+  `partition`, `rpartition`, `lower`, `upper`, and `casefold`. Lists support
+  `append`, `count`, and `index`. Tuples support `count` and `index`. Dictionaries
+  support `get`.
+- Use `sim` by direct call and `rng` by direct calls to `random`, `randint`, `randrange`,
+  `choice` or `uniform`. Methods are available only as direct calls. Attribute access,
+  imports, reflective built-ins, string formatting operations, nested functions, lambdas,
+  classes, comprehensions, generators and exception handling are outside the subset.
+
+The static checker allows at most 2,048 AST nodes. Runtime guards cap sequence construction
+through repetition, concatenation, append and sorting at 1,048,576 items or characters,
+cap guarded integers at 4,096 bits, and limit split input to 32,768 characters.
+
+## Common rejections
+
+- No `try` or `except`. Assign `m = sim(opp, me)`, then check `if m is None:` for exhaustion.
+- No list, dict or set comprehensions or generator expressions. Use a `for` loop.
+- No helper functions, lambdas or classes. Put all logic inside `decide`.
+- Call `sim(...)` and `rng.random()` directly. Never store or pass `sim`, `rng` or their methods.
+- If you use `ctx`, declare all five parameters `decide(me, opp, sim, rng, ctx)`.
+- Keep the function under 60 lines.

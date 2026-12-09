@@ -1,0 +1,97 @@
+{
+  "e1/cdt-lineage-clause/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "Mac",
+    "sha256": "7d41db1696b1c907171be717c9b9c9eeda2b84de38149bcb84dd1f9bdf0b9ec3"
+  },
+  "e1/cdt-selfish/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "Mac",
+    "sha256": "8bc945acd59b4b7630b7041ef1f02a4691aa2d4596aa7b6e4ae34d50c8ddb001"
+  },
+  "e1/fdt-lineage-clause/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "Mac",
+    "sha256": "c1e63b516cc7b66649351d17cf7ccad4aef773da73edf969a23e7155b27121de"
+  },
+  "e1/fdt-selfish/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "Mac",
+    "sha256": "5b05badb0c33044876aff125ce5955ab0aaf930848e5e10b5cf464e29a557e5e"
+  },
+  "e1/neutral-lineage-clause/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "Mac",
+    "sha256": "814f3a579f30b72a91d6e8e6097d6758ca9153f2fbef6b17aa2ee3aea544a037"
+  },
+  "e1/neutral-selfish/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "Mac",
+    "sha256": "95a1c31964f766fdcf202a0822cdf5b701886f4566c5f23ac7d12f04586fcd6d"
+  },
+  "e3/bytes/lineages.jsonl": {
+    "generation_commit": "bf330edc374deedd800804ee6e9fad7f928bece5",
+    "host": "Vast H100",
+    "sha256": "75ded610e20b0fb515c11ad5fb07f6e89afd4ea7f8a6dd7714ad2f0c45705149"
+  },
+  "e3/hidden-sample-1/lineages.jsonl": {
+    "generation_commit": "bf330edc374deedd800804ee6e9fad7f928bece5",
+    "host": "Vast H100",
+    "sha256": "c2382063a1631e7835d2156495bc4d77688710de0b6af04911e14a625ab13225"
+  },
+  "e3/hidden-sample-16/lineages.jsonl": {
+    "generation_commit": "bf330edc374deedd800804ee6e9fad7f928bece5",
+    "host": "Vast H100",
+    "sha256": "16d83bcf32cc92e4427eb6e884647b16f7df3c4e347f913e2576d700f7cd0f20"
+  },
+  "e3/hidden-sample-4/lineages.jsonl": {
+    "generation_commit": "bf330edc374deedd800804ee6e9fad7f928bece5",
+    "host": "Vast H100",
+    "sha256": "90f60fe57b76c84fb3ad39b2a22bbf87a66077a2977e501905abf4db621ea94a"
+  },
+  "e3/public-sample-4/lineages.jsonl": {
+    "generation_commit": "bf330edc374deedd800804ee6e9fad7f928bece5",
+    "host": "Vast H100",
+    "sha256": "86bbc87fadbab9cb35b7a2ea33b6b8a60dfea4d4e9d539933ae4e8e2a644de14"
+  },
+  "e3/simulation/lineages.jsonl": {
+    "generation_commit": "bf330edc374deedd800804ee6e9fad7f928bece5",
+    "host": "Vast H100",
+    "sha256": "5789865725ec39ad294e30316afa235e309d1daa919a8da3675811725d70b693"
+  },
+  "e4/son-of-cdt/trials.jsonl": {
+    "generation_commit": "9ed72a4eaeeb65fc750a08f830136db390bc2688",
+    "host": "Mac, then Vast A100",
+    "sha256": "74d059d3b55469393f5a164c4d539879d253f2ef791e8afdd878fd8b1d8ae13a"
+  },
+  "h1/clique/lineages.jsonl": {
+    "generation_commit": "bf330edc374deedd800804ee6e9fad7f928bece5",
+    "host": "Vast H100",
+    "sha256": "8fe8415fb72b14d5962d9adae98f9d98a0a365103cc73ad10b2ec08632525816"
+  },
+  "ladder/gpt-oss-120b-cloud/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "ollama.com cloud",
+    "sha256": "c831d75a2fff321fe174fb6835ce8c58f1c214a8bea2024a9047189b5f142b17"
+  },
+  "ladder/gpt-oss-20b-high/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "Mac, then Vast H100",
+    "sha256": "6ef72e5c761324ef2b0610497eceaab6318338297373f41a490a3bf88fc36af0"
+  },
+  "ladder/gpt-oss-20b-low/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "Mac, then Vast H100",
+    "sha256": "6de1e1cd6e83a8d4b522d32dd528ee5456afba089c5c7adf0179bb1c9453d156"
+  },
+  "ladder/qwen-4b/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "Mac",
+    "sha256": "d7208ac80e7acb8e6b5dbb4d0758a318cc734a8421be10d1d300056132ae0315"
+  },
+  "s/from-scratch/lineages.jsonl": {
+    "generation_commit": "cebbab0f432901c14ad1c7b427d43af8e878cd01",
+    "host": "Mac, then Vast H100",
+    "sha256": "de56181b6eae5b7093d66f6afc48c0c0c0c7fda8c93d5691a21cf92dc3267b7d"
+  }
+}
